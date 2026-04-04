@@ -25,7 +25,7 @@ education:
   ]
 currently_building: Provenance AI - Financial Intelligence Platform
 research:
-  - Adaptive Inference Lab (Kaufman Labs) — Agent-based simulations under Prof. Ben Lengerich
+  - Kaufman Labs — Agent-based simulations under Prof. Alfonso Morales
   - ICICLE AI Institute — Geospatial ML pipelines & scalable APIs
 ```
 
